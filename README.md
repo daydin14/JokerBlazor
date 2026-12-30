@@ -32,7 +32,8 @@ JokerBlazor is a standalone Blazor WebAssembly app. It runs in the browser and i
 - Hear the joke with the browser speech API.
 - Guess a two-part punchline. A correct guess celebrates; motion is skipped when the system asks for less motion.
 - Download a PNG joke card.
-- Install the app. The service worker caches the app shell, and the last jokes plus favorites stay in local storage for offline use.
+- Install the app. Master's PWA manifest, icons, and service worker stay in place. The service worker caches the app shell, and the last jokes plus favorites stay in local storage for offline use.
+- Google Tag Manager (`GTM-52WZGK5D`) is unchanged. There is no separate GA4 snippet.
 - Keyboard: Space or N next, F favorite, R reveal, C copy, ? shortcuts.
 
 ## Run it locally
