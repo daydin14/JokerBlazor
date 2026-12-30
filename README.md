@@ -1,25 +1,12 @@
 # JokerBlazor
 
-[![.NET](https://img.shields.io/badge/.NET%2010-512BD4?logo=dotnet&logoColor=fff)](https://dotnet.microsoft.com/)
-[![Blazor](https://img.shields.io/badge/Blazor%20WebAssembly-512BD4?logo=blazor&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
-[![MudBlazor](https://img.shields.io/badge/MudBlazor-594AE2?logo=blazor&logoColor=white)](https://mudblazor.com/)
-[![JokeAPI](https://img.shields.io/badge/JokeAPI-512BD4?logo=api&logoColor=white)](https://v2.jokeapi.dev/)
+[![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
+[![Material UI](https://img.shields.io/badge/Material%20Ui-007FFF?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
 
-**Live site: [https://daydin14.github.io/JokerBlazor/](https://daydin14.github.io/JokerBlazor/)**
+[![JokeAPI](https://img.shields.io/badge/JokeAPI-512BD4?style=for-the-badge&logo=api&logoColor=white)](https://v2.jokeapi.dev/)
 
-JokerBlazor is a standalone Blazor WebAssembly app. It runs in the browser and is published to GitHub Pages. It still targets `net10.0`. `global.json` uses `rollForward: latestMajor`, so the .NET 11 SDK can build it.
-
-## Pictures
-
-### Desktop
-
-![Jokes page in light mode](./Assets/jokes_lightmode.png)
-![Jokes page in dark mode](./Assets/jokes_darkmode.png)
-
-### Phone
-
-![Jokes page in light mode on a phone](./Assets/jokes_lightmode_mobile.png)
-![Jokes page in dark mode on a phone](./Assets/jokes_darkmode_mobile.png)
+JokerBlazor is a standalone Blazor WebAssembly app. Ask JokeAPI for a joke, blacklist topics you want to skip, and step back through the jokes from this visit. Light and dark mode are both included.
 
 ## What you can do
 
@@ -33,7 +20,6 @@ JokerBlazor is a standalone Blazor WebAssembly app. It runs in the browser and i
 - Guess a two-part punchline. A correct guess celebrates; motion is skipped when the system asks for less motion.
 - Download a PNG joke card.
 - Install the app. Master's PWA manifest, icons, and service worker stay in place. The service worker caches the app shell, and the last jokes plus favorites stay in local storage for offline use.
-- Google Tag Manager (`GTM-52WZGK5D`) is unchanged. There is no separate GA4 snippet.
 - Keyboard: Space or N next, F favorite, R reveal, C copy, ? shortcuts.
 
 ## Run it locally
